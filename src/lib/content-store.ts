@@ -1,4 +1,5 @@
 import "server-only";
+import { industryEditions } from "./industryEditions";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { getDatabase, hasDatabase } from "@/lib/database";
@@ -77,14 +78,22 @@ export async function getProduct(slug: string): Promise<Product | undefined> {
   return row ? mapProduct(row) : undefined;
 }
 
+function withIndustryGuides(items: NewsArticle[]) {
+  const slugs = new Set(items.map(item => item.slug));
+  return items.concat(industryEditions.filter(item => item.status === "published" && !slugs.has(item.slug)))
+    .sort((a,b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+}
+
 export async function getPublishedNews(): Promise<NewsArticle[]> {
-  if (!hasDatabase()) return (await readLocalStore()).news.filter((article) => article.status === "published").sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  if (!hasDatabase()) return withIndustryGuides((await readLocalStore()).news.filter((article) => article.status === "published"));
   await ensureSeedCatalog();
   const rows = await getDatabase()`SELECT id, slug, title, excerpt, content, category, status, published_at, source_name, source_url, source_published_at, source_author, updated_published_at, key_takeaways, geo_summary, related_product_ids FROM news_articles WHERE status = 'published' AND deleted_at IS NULL ORDER BY published_at DESC`;
-  return (rows as unknown as NewsRow[]).map(mapNews);
+  return withIndustryGuides((rows as unknown as NewsRow[]).map(mapNews));
 }
 
 export async function getNewsArticle(slug: string): Promise<NewsArticle | undefined> {
+  const guide = industryEditions.find(item => item.status === "published" && item.slug === slug);
+  if (guide) return guide;
   if (!hasDatabase()) return (await getPublishedNews()).find((article) => article.slug === slug);
   await ensureSeedCatalog();
   const rows = await getDatabase()`SELECT id, slug, title, excerpt, content, category, status, published_at, source_name, source_url, source_published_at, source_author, updated_published_at, key_takeaways, geo_summary, related_product_ids FROM news_articles WHERE slug = ${slug} AND status = 'published' AND deleted_at IS NULL LIMIT 1`;

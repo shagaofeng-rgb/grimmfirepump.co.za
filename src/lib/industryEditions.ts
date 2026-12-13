@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "fc5f1ca4-81b4-5ab9-9804-f998e98a77a8",
+    "slug": "cape-town-booster-water-meter-review",
+    "title": "What a water meter can tell a Cape Town booster pump buyer",
+    "status": "published",
+    "excerpt": "Compare water volume separately from pressure when reviewing a booster pump quote. A lower electricity bill and a lower water bill need different evidence.",
+    "content": [
+      "Associated Press reported on 1 December that Cape Town had introduced water restrictions following a decline in dam levels. For facilities teams reviewing water use, that news is a reason to check what the property’s meters actually measure. Consult the municipality for the rules currently applicable to a particular site.",
+      "## Which meter covers the equipment in the quote?",
+      "Imagine a commercial building with a municipal meter at the boundary and a second meter on the boosted branch. During one day, the first records 48 cubic metres and the second records 35. The difference of 13 cubic metres is worth investigating. It cannot be labelled a leak simply by subtracting the two readings.",
+      "A separate supply branch, a change in stored water or readings taken at different times can all affect the comparison. A first step is to draw the meter locations and identify what sits between them. Ask the building team to record tank levels alongside the readings for the same interval.",
+      "## How would GRIMM PUMP Africa assess a savings claim?",
+      "When considering our Frequency Conversion Water Supply Equipment, ask the supplier which electrical meter covers the proposed equipment and which water meter records its delivered volume. Compare energy per cubic metre only across periods with similar service requirements, including pressure at the agreed delivery point.",
+      "If an offer also forecasts lower water consumption, ask for the separate assumption behind that prediction. A variable-speed package changes how pumping responds to demand. A promised reduction in water use needs its own measured baseline and a review by the project engineer."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-13T10:15:00+08:00",
+    "updatedAt": "2026-12-13T10:15:00+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Compare water volume separately from pressure when reviewing a booster pump quote. A lower electricity bill and a lower water bill need different evidence."
+  },
+  {
     "id": "38af427e-8f6b-5f72-bd49-acbc1ad176ae",
     "slug": "booster-pump-quote-water-availability",
     "title": "What a booster pump quote needs beyond a pressure reading",
@@ -26,6 +47,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "cape-town-booster-water-meter-review": {"sourceName":"Associated Press","sourcePublishedAt":"2026-12-01","sourceUrl":"https://apnews.com/article/20bdcc41ac061379e957ec62ee215cad","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "booster-pump-quote-water-availability": {
     "sourceName": "City of Tshwane",
     "sourcePublishedAt": "2026-12-02",

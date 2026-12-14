@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "4c2aeb77-3026-5766-95b2-d9ec55e43b79",
+    "slug": "cape-town-booster-usable-water-storage",
+    "title": "How much stored water can a building booster use?",
+    "status": "published",
+    "excerpt": "A tank label gives its nominal capacity. A building manager needs the usable volume available at the start of a maintenance window and the time to refill.",
+    "content": [
+      "The City of Cape Town issued a maintenance notice for 14 to 18 December. It flagged possible pressure reductions or interruptions for some activities and distinguished visual leak detection, where disruption was not expected. Building teams should check the activity listed for their own area.",
+      "## How much of the tank is available?",
+      "Consider a building with a tank labelled 10,000 litres. The last reading before a planned interruption shows 7,000 litres. If the approved operating limits leave 2,000 litres unavailable to the booster, the working figure for this example is 5,000 litres.",
+      "Look at use during the actual hours in question. A morning demand peak in a residential building can make a full-day average misleading. Keep any separately designated reserve outside this calculation and ask the responsible engineer to confirm the usable range.",
+      "## What happens when the supply returns?",
+      "For a GRIMM PUMP Africa Frequency Conversion Water Supply Equipment enquiry, send the tank level record and a demand profile alongside the required delivery pressure. Variable speed can help manage delivery pressure within the design limits. The booster cannot replenish a supply that has stopped.",
+      "Ask the designer to compare the expected incoming flow after restoration with simultaneous building demand. Only the balance is available to refill storage. That calculation tells the facilities team whether the tank can recover before the next busy period."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-14T15:46:51+08:00",
+    "updatedAt": "2026-12-14T15:46:51+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "A tank label gives its nominal capacity. A building manager needs the usable volume available at the start of a maintenance window and the time to refill."
+  },
+  {
     "id": "fc5f1ca4-81b4-5ab9-9804-f998e98a77a8",
     "slug": "cape-town-booster-water-meter-review",
     "title": "What a water meter can tell a Cape Town booster pump buyer",
@@ -47,6 +68,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "cape-town-booster-usable-water-storage": {"sourceName":"City of Cape Town","sourcePublishedAt":"2026-12-11","sourceUrl":"https://www.capetown.gov.za/media-and-news/planned-water-supply-maintenance-from-14-to-18-december-2026/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "cape-town-booster-water-meter-review": {"sourceName":"Associated Press","sourcePublishedAt":"2026-12-01","sourceUrl":"https://apnews.com/article/20bdcc41ac061379e957ec62ee215cad","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "booster-pump-quote-water-availability": {
     "sourceName": "City of Tshwane",

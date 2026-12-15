@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "bf07aaf9-79be-5e4e-9ea7-8b444a0086da",
+    "slug": "data-centre-shared-fire-pump-scope",
+    "title": "One fire pump package or one per data centre building?",
+    "status": "published",
+    "excerpt": "Before totalling fire pump offers for a campus, mark the buildings served by each approved system. A shared package can appear in more than one tender.",
+    "content": [
+      "TechCentral reported environmental authorisation for a proposed data centre development in Chartwell, north of Johannesburg. Its reporting describes a proposal alongside land covered by earlier approvals. Those planning boundaries tell a buyer very little about how a future fire protection system might be divided.",
+      "## Why do two bids contain the same pump room?",
+      "Consider an illustrative campus tender. A building contractor includes a pump package because it appears on the drawing for Hall A. A separate infrastructure bidder allows for the same room on a site services drawing. Both have priced a real line on their schedules. Adding the totals can count one package twice.",
+      "The reverse can also happen. Both bidders may treat the room as work by others. Give the room a single reference across the drawings, then identify the party responsible for supply, delivery and the agreed site services.",
+      "## What must the equipment quote identify?",
+      "For a GRIMM PUMP Africa Diesel Engine + Jockey Pump Set enquiry, attach the approved equipment schedule and name the room and system it serves. Ask the supplier to identify the diesel main pump and the pressure-maintenance pump separately within that package.",
+      "The responsible fire engineer determines the system arrangement and duties. Procurement can then compare quantities against that decision. Nothing in the Chartwell report establishes a pump specification, a supplier appointment or a shared design for that project."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-15T09:12:30+08:00",
+    "updatedAt": "2026-12-15T09:12:30+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Before totalling fire pump offers for a campus, mark the buildings served by each approved system. A shared package can appear in more than one tender."
+  },
+  {
     "id": "4c2aeb77-3026-5766-95b2-d9ec55e43b79",
     "slug": "cape-town-booster-usable-water-storage",
     "title": "How much stored water can a building booster use?",
@@ -68,6 +89,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "data-centre-shared-fire-pump-scope": {"sourceName":"TechCentral","sourcePublishedAt":"2026-12-14","sourceUrl":"https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/","productUrl":"/products/diesel-engine-plus-jockey-pump-set","productName":"Diesel Engine + Jockey Pump Set"},
   "cape-town-booster-usable-water-storage": {"sourceName":"City of Cape Town","sourcePublishedAt":"2026-12-11","sourceUrl":"https://www.capetown.gov.za/media-and-news/planned-water-supply-maintenance-from-14-to-18-december-2026/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "cape-town-booster-water-meter-review": {"sourceName":"Associated Press","sourcePublishedAt":"2026-12-01","sourceUrl":"https://apnews.com/article/20bdcc41ac061379e957ec62ee215cad","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "booster-pump-quote-water-availability": {

@@ -5,23 +5,23 @@ export const industryEditions: NewsArticle[] = [
   {
     "id": "bf07aaf9-79be-5e4e-9ea7-8b444a0086da",
     "slug": "data-centre-shared-fire-pump-scope",
-    "title": "One fire pump package or one per data centre building?",
+    "title": "Who takes delivery of a shared data centre fire pump?",
     "status": "published",
-    "excerpt": "Before totalling fire pump offers for a campus, mark the buildings served by each approved system. A shared package can appear in more than one tender.",
+    "excerpt": "A shared pump room can serve halls handed over months apart. Agree who accepts the equipment and which return visits the supplier has priced.",
     "content": [
       "TechCentral reported environmental authorisation for a proposed data centre development in Chartwell, north of Johannesburg. Its reporting describes a proposal alongside land covered by earlier approvals. Those planning boundaries tell a buyer very little about how a future fire protection system might be divided.",
-      "## Why do two bids contain the same pump room?",
-      "Consider an illustrative campus tender. A building contractor includes a pump package because it appears on the drawing for Hall A. A separate infrastructure bidder allows for the same room on a site services drawing. Both have priced a real line on their schedules. Adding the totals can count one package twice.",
-      "The reverse can also happen. Both bidders may treat the room as work by others. Give the room a single reference across the drawings, then identify the party responsible for supply, delivery and the agreed site services.",
-      "## What must the equipment quote identify?",
-      "For a GRIMM PUMP Africa Diesel Engine + Jockey Pump Set enquiry, attach the approved equipment schedule and name the room and system it serves. Ask the supplier to identify the diesel main pump and the pressure-maintenance pump separately within that package.",
-      "The responsible fire engineer determines the system arrangement and duties. Procurement can then compare quantities against that decision. Nothing in the Chartwell report establishes a pump specification, a supplier appointment or a shared design for that project."
+      "## What if the second hall opens six months later?",
+      "Consider an illustrative campus where the fire engineer has specified a shared pump room. The infrastructure team takes delivery in March. Hall A is due for handover in June and Hall B in December. A quotation includes one visit by a supplier representative. Which milestone does it cover?",
+      "Write each proposed visit on its own line, with a purpose and a party authorised to sign the record. The owner might want a delivery inspection, attendance during an agreed commissioning programme and a later session for the facilities team. The project specialists define the required work and attendance.",
+      "## What is included after delivery?",
+      "For a GRIMM PUMP Africa Diesel Engine + Jockey Pump Set enquiry, ask for the equipment price and the cost of any additional attendance separately. Request the travel basis, notice period and terms for a postponed visit. Ask which event starts the warranty for each item in the package.",
+      "If the owner changes facilities contractors between halls, identify who keeps the original records and passes them on. A second handover may call for another visit even when the equipment stays in the same room. This example is independent of the Chartwell development."
     ],
     "category": "Procurement guide",
     "publishedAt": "2026-12-15T09:12:30+08:00",
-    "updatedAt": "2026-12-15T09:12:30+08:00",
+    "updatedAt": "2026-12-15T09:24:01+08:00",
     "relatedProductIds": [],
-    "geoSummary": "Before totalling fire pump offers for a campus, mark the buildings served by each approved system. A shared package can appear in more than one tender."
+    "geoSummary": "A shared pump room can serve halls handed over months apart. Agree who accepts the equipment and which return visits the supplier has priced."
   },
   {
     "id": "4c2aeb77-3026-5766-95b2-d9ec55e43b79",

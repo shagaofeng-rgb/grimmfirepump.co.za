@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "adc90b54-ca39-5290-9456-38a60222318e",
+    "slug": "mwache-dam-booster-inlet-pressure",
+    "title": "What inlet pressure should a booster quote assume?",
+    "status": "published",
+    "excerpt": "A dam progress update cannot tell a building owner the pressure at the incoming pipe. A booster quotation should say where its inlet value came from.",
+    "content": [
+      "The News Booth reports that construction of the Mwache Multipurpose Dam in Kwale County, Kenya, has reached 87.9% overall completion. The project is expected to improve water supply in Kwale and Mombasa counties.",
+      "## Which reading belongs on the quotation?",
+      "A pressure reading taken on a quiet afternoon may be the only figure the building manager has. The engineer reviewing the booster proposal needs to know what happens at the same point when the building draws water at its busiest time.",
+      "We would record the location of the gauge, the time and the flow associated with each reading. If the connection is still pending, label the provisional pressure and identify who supplied the estimate.",
+      "## How high must the water travel?",
+      "For our Frequency Conversion Water Supply Equipment, include the elevation difference between the proposed set and the highest outlet the engineer needs to serve. Ask the engineer to confirm the required pressure there and the losses along the route.",
+      "Two suppliers may have allowed for different incoming pressures. Put those assumptions side by side before comparing their motor sizes. A variable-speed booster can adjust pressure within its operating range. It still depends on the water available at the inlet."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-16T09:53:01+08:00",
+    "updatedAt": "2026-12-16T09:53:01+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "A dam progress update cannot tell a building owner the pressure at the incoming pipe. A booster quotation should say where its inlet value came from."
+  },
+  {
     "id": "bf07aaf9-79be-5e4e-9ea7-8b444a0086da",
     "slug": "data-centre-shared-fire-pump-scope",
     "title": "Who takes delivery of a shared data centre fire pump?",
@@ -89,6 +110,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "mwache-dam-booster-inlet-pressure": {"sourceName":"The News Booth","sourcePublishedAt":"2026-12-15","sourceUrl":"https://www.thenewsbooth.co.ke/article/mwache-dam-reaches-879-completion-set-to-boost-water-supply-in-coast-region","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "data-centre-shared-fire-pump-scope": {"sourceName":"TechCentral","sourcePublishedAt":"2026-12-14","sourceUrl":"https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/","productUrl":"/products/diesel-engine-plus-jockey-pump-set","productName":"Diesel Engine + Jockey Pump Set"},
   "cape-town-booster-usable-water-storage": {"sourceName":"City of Cape Town","sourcePublishedAt":"2026-12-11","sourceUrl":"https://www.capetown.gov.za/media-and-news/planned-water-supply-maintenance-from-14-to-18-december-2026/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "cape-town-booster-water-meter-review": {"sourceName":"Associated Press","sourcePublishedAt":"2026-12-01","sourceUrl":"https://apnews.com/article/20bdcc41ac061379e957ec62ee215cad","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

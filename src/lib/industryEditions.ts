@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "e6bc6037-009d-5f3f-bb44-53f29aa69632",
+    "slug": "storage-refill-building-booster-flow",
+    "title": "Does a refill spike belong in the booster pump duty?",
+    "status": "published",
+    "excerpt": "A supply meter can record water going into storage as well as water used in a building. Trace the pipework before using a refill peak in a booster enquiry.",
+    "content": [
+      "On 16 December the City of Tshwane reported a delay in emergency maintenance at Pretoria West Low-Level Reservoir. The work had originally been scheduled for 09:00 to 21:00 on 15 December.",
+      "## Which side of the tank is the meter on?",
+      "Consider a building where the municipal inlet fills a storage tank and a downstream booster supplies the tenants. After an interruption, the inlet meter can show a sharp rise as storage recovers. The booster may see a much smaller flow.",
+      "Suppose the inlet records 12 kL over an hour and the water in storage increases by 8 kL. With no other inflows, outlets or losses, the building used 4 kL in that hour. That average still tells us little about the busiest five minutes.",
+      "## Which record should go with the enquiry?",
+      "For our Frequency Conversion Water Supply Equipment, we would ask the consultant to mark the meter, tank and booster on the same drawing. Give each flow record a time interval and identify which side of the tank it describes.",
+      "If the municipal meter is the only record available, mark the refill period and the meter location on the chart. That lets the designer identify where a separate demand record is needed."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-17T09:17:41+08:00",
+    "updatedAt": "2026-12-17T09:17:41+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "A supply meter can record water going into storage as well as water used in a building. Trace the pipework before using a refill peak in a booster enquiry."
+  },
+  {
     "id": "adc90b54-ca39-5290-9456-38a60222318e",
     "slug": "mwache-dam-booster-inlet-pressure",
     "title": "What inlet pressure should a booster quote assume?",
@@ -110,6 +131,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "storage-refill-building-booster-flow": {"sourceName":"City of Tshwane","sourcePublishedAt":"2026-12-16","sourceUrl":"https://www.tshwane.gov.za/?p=110268","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "mwache-dam-booster-inlet-pressure": {"sourceName":"The News Booth","sourcePublishedAt":"2026-12-15","sourceUrl":"https://www.thenewsbooth.co.ke/article/mwache-dam-reaches-879-completion-set-to-boost-water-supply-in-coast-region","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "data-centre-shared-fire-pump-scope": {"sourceName":"TechCentral","sourcePublishedAt":"2026-12-14","sourceUrl":"https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/","productUrl":"/products/diesel-engine-plus-jockey-pump-set","productName":"Diesel Engine + Jockey Pump Set"},
   "cape-town-booster-usable-water-storage": {"sourceName":"City of Cape Town","sourcePublishedAt":"2026-12-11","sourceUrl":"https://www.capetown.gov.za/media-and-news/planned-water-supply-maintenance-from-14-to-18-december-2026/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

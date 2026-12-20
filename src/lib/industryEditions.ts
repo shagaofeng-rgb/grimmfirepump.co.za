@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "37ad11d9-8c8b-53f1-aaf8-0c63e26a5c5b",
+    "slug": "water-supply-booster-operating-hours",
+    "title": "How many hours can the water supply pump actually run?",
+    "status": "published",
+    "excerpt": "Daily water delivery depends on how long the pump can run. A flow figure in cubic metres per hour needs an operating record alongside it.",
+    "content": [
+      "Radio Nigeria Kaduna reported on 18 December on rehabilitation at the Jebba waterworks in Kwara State. A pump operator told the station that irregular electricity supply limited the hours of operation and the volume delivered to consumers.",
+      "## Where the daily total changes",
+      "Take a separate building supply example. A pump delivering a steady 20 cubic metres per hour for 12 hours moves 240 cubic metres. If it runs for only eight hours at the same flow, delivery falls to 160 cubic metres.",
+      "To understand the shortfall, we would compare three entries in the shift log. When was power available? When was the pump running? When was water actually flowing? A gap between those entries tells the manager where to ask the next question.",
+      "## What a speed controller can change",
+      "Our Frequency Conversion Water Supply Equipment is intended for booster duties with variable demand. Speed control can vary pump output while the equipment is operating. It cannot provide electricity during a supply interruption.",
+      "Send a flow record and the available operating hours for the same day when requesting a review. The consultant can then separate a shortage of running time from a limit on the flow the equipment can deliver."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-20T12:37:04+08:00",
+    "updatedAt": "2026-12-20T12:37:04+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Daily water delivery depends on how long the pump can run. A flow figure in cubic metres per hour needs an operating record alongside it."
+  },
+  {
     "id": "e6bc6037-009d-5f3f-bb44-53f29aa69632",
     "slug": "storage-refill-building-booster-flow",
     "title": "Does a refill spike belong in the booster pump duty?",
@@ -131,6 +152,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "water-supply-booster-operating-hours": {"sourceName":"Radio Nigeria Kaduna","sourcePublishedAt":"2026-12-18","sourceUrl":"https://www.radionigeriakaduna.gov.ng/2026/12/18/jebba-residents-commend-gov-abdulrazaq-over-waterworks-rehabilitation/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "storage-refill-building-booster-flow": {"sourceName":"City of Tshwane","sourcePublishedAt":"2026-12-16","sourceUrl":"https://www.tshwane.gov.za/?p=110268","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "mwache-dam-booster-inlet-pressure": {"sourceName":"The News Booth","sourcePublishedAt":"2026-12-15","sourceUrl":"https://www.thenewsbooth.co.ke/article/mwache-dam-reaches-879-completion-set-to-boost-water-supply-in-coast-region","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "data-centre-shared-fire-pump-scope": {"sourceName":"TechCentral","sourcePublishedAt":"2026-12-14","sourceUrl":"https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/","productUrl":"/products/diesel-engine-plus-jockey-pump-set","productName":"Diesel Engine + Jockey Pump Set"},

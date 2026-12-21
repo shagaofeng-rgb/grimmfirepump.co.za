@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "41ac32c2-4ca1-547e-994e-5197c3887ac9",
+    "slug": "water-main-repair-building-pressure-return",
+    "title": "When will water reach the top floor after a main is repaired?",
+    "status": "published",
+    "excerpt": "In the Montford notice the repair clock started with the work. A building manager also needs the time water returns at the inlet.",
+    "content": [
+      "On 18 December, ESP reported a burst on a 750 mm steel pumping main at Northdene 3 in eThekwini. The report cited an estimated eight to ten hours of work once repairs began, subject to complications.",
+      "## Which clock did the notice start?",
+      "A resident starts counting when the tap runs dry. The repair team may count from the start of work after the affected section has been isolated. Both times can be accurate and still leave several hours between them.",
+      "For a building with a break tank, the facilities team has a third time to record. When did incoming water start to raise the level in that tank again?",
+      "## What to send with a booster enquiry",
+      "For a review of Frequency Conversion Water Supply Equipment, we would ask for the inlet reading, tank level and pressure at an upper-floor outlet over the same period. Mark the time the supply returned at the property boundary.",
+      "If the tank is still waiting for incoming water, a quote for a different booster cannot explain the delay. Once the inlet has recovered, the same record helps the engineer assess the building side of the system."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-21T09:27:26+08:00",
+    "updatedAt": "2026-12-21T09:27:26+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "In the Montford notice the repair clock started with the work. A building manager also needs the time water returns at the inlet."
+  },
+  {
     "id": "37ad11d9-8c8b-53f1-aaf8-0c63e26a5c5b",
     "slug": "water-supply-booster-operating-hours",
     "title": "How many hours can the water supply pump actually run?",
@@ -152,6 +173,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "water-main-repair-building-pressure-return": {"sourceName":"ESP","sourcePublishedAt":"2026-12-18","sourceUrl":"https://go.esp.info/story/water-outage-montford-eolPFX0lL70n1pY5XOLt","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "water-supply-booster-operating-hours": {"sourceName":"Radio Nigeria Kaduna","sourcePublishedAt":"2026-12-18","sourceUrl":"https://www.radionigeriakaduna.gov.ng/2026/12/18/jebba-residents-commend-gov-abdulrazaq-over-waterworks-rehabilitation/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "storage-refill-building-booster-flow": {"sourceName":"City of Tshwane","sourcePublishedAt":"2026-12-16","sourceUrl":"https://www.tshwane.gov.za/?p=110268","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "mwache-dam-booster-inlet-pressure": {"sourceName":"The News Booth","sourcePublishedAt":"2026-12-15","sourceUrl":"https://www.thenewsbooth.co.ke/article/mwache-dam-reaches-879-completion-set-to-boost-water-supply-in-coast-region","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

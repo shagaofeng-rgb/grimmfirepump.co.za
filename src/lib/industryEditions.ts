@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "8a8414f3-3e95-5909-8a92-5a9e667f221f",
+    "slug": "water-tanker-deliveries-booster-peak-demand",
+    "title": "Can a tanker delivery log tell you the booster flow rate?",
+    "status": "published",
+    "excerpt": "Delivery notes show what reached storage. Timed tank readings between deliveries help identify periods of heavy use.",
+    "content": [
+      "On 21 December, The Citizen reported that Johannesburg Water had received 31 of the 36 water tankers it had procured. The article distinguishes the vehicles already delivered from the full order.",
+      "## A busy hour between deliveries",
+      "Suppose a tank receives 10,000 litres and the building uses that volume over ten hours. The average is 1,000 litres an hour. If the stored volume falls by 3,000 litres in one hour with no inflow or other losses, demand during that hour averages three times as much.",
+      "The hourly reading still leaves open how many outlets draw water at the same moment. A short period of heavy use can disappear inside the hour.",
+      "## What to send with a pressure reading",
+      "For a Horizontal Booster Pump Group enquiry, include time-stamped tank levels and delivery receipts. Identify the elevation and pressure required at the outlet the engineer expects to be hardest to supply.",
+      "Mark every refill on the same record. If a tanker was unloading while residents drew water, the change in storage alone will understate the volume used."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-22T09:16:35+08:00",
+    "updatedAt": "2026-12-22T09:16:35+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Delivery notes show what reached storage. Timed tank readings between deliveries help identify periods of heavy use."
+  },
+  {
     "id": "41ac32c2-4ca1-547e-994e-5197c3887ac9",
     "slug": "water-main-repair-building-pressure-return",
     "title": "When will water reach the top floor after a main is repaired?",
@@ -173,6 +194,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "water-tanker-deliveries-booster-peak-demand": {"sourceName":"The Citizen","sourcePublishedAt":"2026-12-21","sourceUrl":"https://www.citizen.co.za/news/johannesburg-water-receives-31-new-water-tankers/","productUrl":"/products/horizontal-booster-pump-group","productName":"Horizontal Booster Pump Group"},
   "water-main-repair-building-pressure-return": {"sourceName":"ESP","sourcePublishedAt":"2026-12-18","sourceUrl":"https://go.esp.info/story/water-outage-montford-eolPFX0lL70n1pY5XOLt","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "water-supply-booster-operating-hours": {"sourceName":"Radio Nigeria Kaduna","sourcePublishedAt":"2026-12-18","sourceUrl":"https://www.radionigeriakaduna.gov.ng/2026/12/18/jebba-residents-commend-gov-abdulrazaq-over-waterworks-rehabilitation/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "storage-refill-building-booster-flow": {"sourceName":"City of Tshwane","sourcePublishedAt":"2026-12-16","sourceUrl":"https://www.tshwane.gov.za/?p=110268","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

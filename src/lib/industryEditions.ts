@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "1661414e-1ced-5ea3-a79f-42e67a081ef7",
+    "slug": "booster-controller-incoming-water-interruption",
+    "title": "What should the booster log show when supply drops?",
+    "status": "published",
+    "excerpt": "Check the clocks on the inlet meter and pump controller. A low-pressure complaint can arrive well after the municipal supply changes.",
+    "content": [
+      "On 24 December, eNCA reported a power failure at Rand Water’s Eikenhof pump station. Joburg Water warned that several areas could experience low pressure or lose supply.",
+      "## Two records from one building",
+      "Imagine a building where a storage tank feeds a booster set. The inlet meter records a fall in supply at 08:00. A low-level event appears in the controller log at 09:10.",
+      "The apparent gap is 70 minutes. If the controller clock is ten minutes fast, the second event occurred at 09:00. That changes the interval to one hour. These times illustrate a record check at a hypothetical building.",
+      "## Which information travels with the enquiry?",
+      "For variable-frequency water supply equipment, we would ask which events the proposed controller can record and whether the timestamps can be exported. Check whether inlet flow and tank level come from the same system or require separate records.",
+      "Send the engineer a short extract covering the period before and after the complaint, with the clock offset noted. The sequence helps the engineer decide where to look next. It cannot establish the cause on its own."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-26T09:14:25+08:00",
+    "updatedAt": "2026-12-26T09:14:25+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Check the clocks on the inlet meter and pump controller. A low-pressure complaint can arrive well after the municipal supply changes."
+  },
+  {
     "id": "8a8414f3-3e95-5909-8a92-5a9e667f221f",
     "slug": "water-tanker-deliveries-booster-peak-demand",
     "title": "Can a tanker delivery log tell you the booster flow rate?",
@@ -194,6 +215,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "booster-controller-incoming-water-interruption": {"sourceName":"eNCA","sourcePublishedAt":"2026-12-24","sourceUrl":"https://www.enca.com/news-top-stories/joburg-residents-warned-low-water-pressure-after-eikenhof-outage","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "water-tanker-deliveries-booster-peak-demand": {"sourceName":"The Citizen","sourcePublishedAt":"2026-12-21","sourceUrl":"https://www.citizen.co.za/news/johannesburg-water-receives-31-new-water-tankers/","productUrl":"/products/horizontal-booster-pump-group","productName":"Horizontal Booster Pump Group"},
   "water-main-repair-building-pressure-return": {"sourceName":"ESP","sourcePublishedAt":"2026-12-18","sourceUrl":"https://go.esp.info/story/water-outage-montford-eolPFX0lL70n1pY5XOLt","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "water-supply-booster-operating-hours": {"sourceName":"Radio Nigeria Kaduna","sourcePublishedAt":"2026-12-18","sourceUrl":"https://www.radionigeriakaduna.gov.ng/2026/12/18/jebba-residents-commend-gov-abdulrazaq-over-waterworks-rehabilitation/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

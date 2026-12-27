@@ -5,23 +5,23 @@ export const industryEditions: NewsArticle[] = [
   {
     "id": "5c5a562d-b853-5052-b172-29e9eedb970d",
     "slug": "booster-pressure-top-floor-inlet-readings",
-    "title": "Low pressure upstairs? Ask for the reading downstairs",
+    "title": "Checking a variable-speed booster for a block of flats",
     "status": "published",
-    "excerpt": "When the top floor loses pressure at breakfast, a reading at the booster inlet after lunch leaves a gap of several hours.",
+    "excerpt": "The sixth-floor shower runs weak at breakfast. The caretaker checks a tap downstairs after lunch and finds nothing wrong. Both observations can be accurate.",
     "content": [
-      "On 22 December, the Sandton Chronicle reported that water levels in the Illovo reservoir and tower had fallen critically low, putting supply to parts of Sandton at risk.",
-      "## Which floor, which supply?",
-      "Take an apartment block where a resident on the sixth floor reports a weak shower at breakfast. The caretaker checks a ground-floor tap after lunch and finds the flow quite normal. Both observations can be true.",
-      "First check the plumbing drawing. The ground floor may draw from a different pressure zone. Ask the building technician for readings at the booster inlet, the discharge and an upper-floor outlet served by that set during the morning peak.",
-      "## What to send with a booster enquiry",
-      "When reviewing variable-frequency water supply equipment, we look at where each reading was taken and the elevation of the outlet above the pump. Record the flow at the time of the test. A closed tap and a running shower give different conditions.",
-      "If the water supply to the pump stops, changing the controller setting cannot restore the supply. If the inlet remains steady, the designer can use the paired readings to check how much pressure the upper floors actually receive."
+      "On 22 December, the Sandton Chronicle reported critically low levels in the Illovo reservoir and tower, putting supply to parts of Sandton at risk. A building manager investigating low pressure needs to know what reached the property at the time of the complaint.",
+      "## Which flats share the pump set?",
+      "Check the plumbing drawing before comparing floors. The ground-floor tap may be in another pressure zone. Ask the technician for readings at the booster inlet, the discharge and an upper-floor outlet on the same supply during the morning peak.",
+      "If the water supply to the pump stops, the controller can’t bring it back. Where the inlet remains steady and pressure falls as more flats draw water, it makes sense to review the duty with the building services engineer.",
+      "## What to include in the enquiry",
+      "GRIMM PUMP’s variable-frequency water supply equipment is intended for building and utility supply. To review a variable-speed booster for this block, we need the flow during the test and the height of the upper outlet above the pump. A reading with the tap shut describes different conditions from a running shower.",
+      "Send the three readings with the time, flow and pressure zone marked on the sketch. If you’re replacing an existing set, include its duty plate so we can discuss the proposed configuration against what’s already installed."
     ],
     "category": "Procurement guide",
     "publishedAt": "2026-12-27T09:27:20+08:00",
-    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T11:24:40+08:00",
     "relatedProductIds": [],
-    "geoSummary": "When the top floor loses pressure at breakfast, a reading at the booster inlet after lunch leaves a gap of several hours."
+    "geoSummary": "The sixth-floor shower runs weak at breakfast. The caretaker checks a tap downstairs after lunch and finds nothing wrong. Both observations can be accurate."
   },
   {
     "id": "1661414e-1ced-5ea3-a79f-42e67a081ef7",

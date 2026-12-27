@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "5c5a562d-b853-5052-b172-29e9eedb970d",
+    "slug": "booster-pressure-top-floor-inlet-readings",
+    "title": "Low pressure upstairs? Ask for the reading downstairs",
+    "status": "published",
+    "excerpt": "When the top floor loses pressure at breakfast, a reading at the booster inlet after lunch leaves a gap of several hours.",
+    "content": [
+      "On 22 December, the Sandton Chronicle reported that water levels in the Illovo reservoir and tower had fallen critically low, putting supply to parts of Sandton at risk.",
+      "## Which floor, which supply?",
+      "Take an apartment block where a resident on the sixth floor reports a weak shower at breakfast. The caretaker checks a ground-floor tap after lunch and finds the flow quite normal. Both observations can be true.",
+      "First check the plumbing drawing. The ground floor may draw from a different pressure zone. Ask the building technician for readings at the booster inlet, the discharge and an upper-floor outlet served by that set during the morning peak.",
+      "## What to send with a booster enquiry",
+      "When reviewing variable-frequency water supply equipment, we look at where each reading was taken and the elevation of the outlet above the pump. Record the flow at the time of the test. A closed tap and a running shower give different conditions.",
+      "If the water supply to the pump stops, changing the controller setting cannot restore the supply. If the inlet remains steady, the designer can use the paired readings to check how much pressure the upper floors actually receive."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "When the top floor loses pressure at breakfast, a reading at the booster inlet after lunch leaves a gap of several hours."
+  },
+  {
     "id": "1661414e-1ced-5ea3-a79f-42e67a081ef7",
     "slug": "booster-controller-incoming-water-interruption",
     "title": "What should the booster log show when supply drops?",
@@ -215,6 +236,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "booster-pressure-top-floor-inlet-readings": {"sourceName":"Sandton Chronicle","sourcePublishedAt":"2026-12-22","sourceUrl":"https://www.citizen.co.za/sandton-chronicle/news-headlines/local-news/2026/12/22/water-pressure-drops-across-sandton-as-illovo-reservoir-tower-reach-critical-levels/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-controller-incoming-water-interruption": {"sourceName":"eNCA","sourcePublishedAt":"2026-12-24","sourceUrl":"https://www.enca.com/news-top-stories/joburg-residents-warned-low-water-pressure-after-eikenhof-outage","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "water-tanker-deliveries-booster-peak-demand": {"sourceName":"The Citizen","sourcePublishedAt":"2026-12-21","sourceUrl":"https://www.citizen.co.za/news/johannesburg-water-receives-31-new-water-tankers/","productUrl":"/products/horizontal-booster-pump-group","productName":"Horizontal Booster Pump Group"},
   "water-main-repair-building-pressure-return": {"sourceName":"ESP","sourcePublishedAt":"2026-12-18","sourceUrl":"https://go.esp.info/story/water-outage-montford-eolPFX0lL70n1pY5XOLt","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},

@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "f3c59233-1f44-560b-ae12-865a6973b8ea",
+    "slug": "booster-pump-backup-power-water-storage",
+    "title": "Will a booster pump run on the building’s backup supply?",
+    "status": "published",
+    "excerpt": "The lights in the passage come back on. The taps upstairs are still dry. Before replacing the booster, check whether the pump room is on the same backup supply.",
+    "content": [
+      "On 25 December, IOL reported that Tshwane had cited electricity interruptions affecting pumping, limited bulk supply and high consumption among the reasons for continuing shortages. A body corporate can narrow down the cause at its own building by checking two records.",
+      "## Two records for the same interruption",
+      "Put the tank level alongside the power changeover record. If the tank held water, ask the electrical contractor whether the booster was included in the backed-up circuits. A generator serving the lifts and passage lights tells you little about the pump room.",
+      "GRIMM PUMP’s variable-frequency water supply equipment is an option for a building that needs pressure boosting as demand varies. The drive needs a suitable supply. It can’t replace missing storage or provide standby power.",
+      "## Separate the two prices",
+      "Ask the pump supplier to identify the motor and drive requirements for the proposed duty. Have the electrical designer review those figures against the loads that run together during an outage.",
+      "For a booster enquiry, send the design flow and head, water source and available supply details. Include the existing motor plate if you have one. Keep any electrical alterations separate from the pump quotation."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-28T09:22:59+08:00",
+    "updatedAt": "2026-12-28T09:22:59+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "The lights in the passage come back on. The taps upstairs are still dry. Before replacing the booster, check whether the pump room is on the same backup supply."
+  },
+  {
     "id": "5c5a562d-b853-5052-b172-29e9eedb970d",
     "slug": "booster-pressure-top-floor-inlet-readings",
     "title": "Checking a variable-speed booster for a block of flats",
@@ -236,6 +257,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "booster-pump-backup-power-water-storage": {"sourceName":"IOL","sourcePublishedAt":"2026-12-25","sourceUrl":"https://iol.co.za/news/south-africa/2026-12-25-tshwane-residents-urged-to-conserve-water-as-supply-challenges-continue/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-pressure-top-floor-inlet-readings": {"sourceName":"Sandton Chronicle","sourcePublishedAt":"2026-12-22","sourceUrl":"https://www.citizen.co.za/sandton-chronicle/news-headlines/local-news/2026/12/22/water-pressure-drops-across-sandton-as-illovo-reservoir-tower-reach-critical-levels/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-controller-incoming-water-interruption": {"sourceName":"eNCA","sourcePublishedAt":"2026-12-24","sourceUrl":"https://www.enca.com/news-top-stories/joburg-residents-warned-low-water-pressure-after-eikenhof-outage","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "water-tanker-deliveries-booster-peak-demand": {"sourceName":"The Citizen","sourcePublishedAt":"2026-12-21","sourceUrl":"https://www.citizen.co.za/news/johannesburg-water-receives-31-new-water-tankers/","productUrl":"/products/horizontal-booster-pump-group","productName":"Horizontal Booster Pump Group"},

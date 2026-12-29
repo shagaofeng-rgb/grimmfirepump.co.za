@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "2fc638b3-d644-52f1-b13a-a999c564e9b1",
+    "slug": "edj-fire-pump-water-supply-boundary",
+    "title": "Where does the water for an EDJ fire pump set come from?",
+    "status": "published",
+    "excerpt": "A shopping centre can have two main fire pumps and still depend on a single water source. That distinction belongs on the tender drawing.",
+    "content": [
+      "On 18 December, Megazone reported concerns raised by the Phoenix Community Policing Forum about hydrant pressure during a fire at Phoenix Plaza. The account describes the difficulties reported by responders. It doesn’t establish a fault in the centre’s own equipment.",
+      "## Trace the suction line on the drawing",
+      "On a commercial tender, GRIMM PUMP’s EDJ Fire Pump Set brings electric, diesel and jockey pumps into one factory-built package. The diesel unit offers another drive option. If both main pumps draw from one tank, the water available to them comes from the same place.",
+      "Ask the fire engineer to mark the point where the site water supply ends and the package supplier’s work begins. The tender should make clear who prices the tank connection, suction pipework and valves.",
+      "## A fair comparison between two offers",
+      "One bidder may start at the tank outlet and another at the pump inlet. A lower total can simply mean that a length of pipe and its fittings are sitting in somebody else’s bill.",
+      "For an EDJ enquiry, send the design flow and pressure, the water source and a marked section of the proposed pump room. Ask us to identify the connection points included in the price."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-29T10:47:12+08:00",
+    "updatedAt": "2026-12-29T10:47:12+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "A shopping centre can have two main fire pumps and still depend on a single water source. That distinction belongs on the tender drawing."
+  },
+  {
     "id": "f3c59233-1f44-560b-ae12-865a6973b8ea",
     "slug": "booster-pump-backup-power-water-storage",
     "title": "Will a booster pump run on the building’s backup supply?",
@@ -257,6 +278,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "edj-fire-pump-water-supply-boundary": {"sourceName":"Yashmika Dukaran, Megazone","sourcePublishedAt":"2026-12-18","sourceUrl":"https://app.megazone.fm/news/c/0/i/99093135/phoenix-plaza-fire-raises-concerns-over-low-water-pressure-and-supply-disruptions","productUrl":"/products/edj-fire-pump-set","productName":"EDJ Fire Pump Set"},
   "booster-pump-backup-power-water-storage": {"sourceName":"IOL","sourcePublishedAt":"2026-12-25","sourceUrl":"https://iol.co.za/news/south-africa/2026-12-25-tshwane-residents-urged-to-conserve-water-as-supply-challenges-continue/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-pressure-top-floor-inlet-readings": {"sourceName":"Sandton Chronicle","sourcePublishedAt":"2026-12-22","sourceUrl":"https://www.citizen.co.za/sandton-chronicle/news-headlines/local-news/2026/12/22/water-pressure-drops-across-sandton-as-illovo-reservoir-tower-reach-critical-levels/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-controller-incoming-water-interruption": {"sourceName":"eNCA","sourcePublishedAt":"2026-12-24","sourceUrl":"https://www.enca.com/news-top-stories/joburg-residents-warned-low-water-pressure-after-eikenhof-outage","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},

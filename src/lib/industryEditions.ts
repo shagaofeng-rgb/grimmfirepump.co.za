@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "41e50fab-871d-503f-9683-f3cf4559834f",
+    "slug": "wqk-sewage-pump-blockage-location",
+    "title": "Would a WQK sewage pump help with a recurring blockage?",
+    "status": "published",
+    "excerpt": "Ask the crew where they pulled the cloth out. A rag caught in the sewer upstream of a pump station and one caught at the pump inlet point to different jobs.",
+    "content": [
+      "On 9 December, Rekord reported sewage overflows at three Pretoria North homes on 5 December. The City of Tshwane attributed the obstructions to cloths and other unsuitable material and said the blockages were cleared on 6 December.",
+      "## Start with the call-out sheet",
+      "If the crew cleared the same stretch of gravity sewer twice, a cutting pump further downstream can’t get at that obstruction. Keep the work on the sewer in the maintenance scope.",
+      "If the records point to repeated fouling at the pump inlet inside the wet well, we’d put a WQK cutting submersible sewage pump on the shortlist. The cutting arrangement needs checking against the material actually reaching the pump. Cloth, grit and hard objects call for different assessments.",
+      "## What belongs in the enquiry",
+      "Include the existing pump duty, wet-well levels and discharge pipe size. A note on what the crew removed and where they found it is worth more here than a general description of the sewage.",
+      "Ask us to review the WQK configuration against those records and confirm the operating curve and material limits. Keep the existing unit in the comparison if the call-outs never involved the pump."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-30T10:34:23+08:00",
+    "updatedAt": "2026-12-30T10:34:23+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Ask the crew where they pulled the cloth out. A rag caught in the sewer upstream of a pump station and one caught at the pump inlet point to different jobs."
+  },
+  {
     "id": "2fc638b3-d644-52f1-b13a-a999c564e9b1",
     "slug": "edj-fire-pump-water-supply-boundary",
     "title": "Where does the water for an EDJ fire pump set come from?",
@@ -278,6 +299,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "wqk-sewage-pump-blockage-location": {"sourceName":"Pretoria Rekord","sourcePublishedAt":"2026-12-09","sourceUrl":"https://www.citizen.co.za/rekord/news-headlines/2026/12/09/tshwane-metro-clears-sewage-blockages-after-pretoria-north-yards-flood/","productUrl":"/products/WQK-Sewage-Pump-Series-Pump","productName":"WQK cutting submersible sewage pump"},
   "edj-fire-pump-water-supply-boundary": {"sourceName":"Yashmika Dukaran, Megazone","sourcePublishedAt":"2026-12-18","sourceUrl":"https://app.megazone.fm/news/c/0/i/99093135/phoenix-plaza-fire-raises-concerns-over-low-water-pressure-and-supply-disruptions","productUrl":"/products/edj-fire-pump-set","productName":"EDJ Fire Pump Set"},
   "booster-pump-backup-power-water-storage": {"sourceName":"IOL","sourcePublishedAt":"2026-12-25","sourceUrl":"https://iol.co.za/news/south-africa/2026-12-25-tshwane-residents-urged-to-conserve-water-as-supply-challenges-continue/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},
   "booster-pressure-top-floor-inlet-readings": {"sourceName":"Sandton Chronicle","sourcePublishedAt":"2026-12-22","sourceUrl":"https://www.citizen.co.za/sandton-chronicle/news-headlines/local-news/2026/12/22/water-pressure-drops-across-sandton-as-illovo-reservoir-tower-reach-critical-levels/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},

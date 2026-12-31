@@ -5,7 +5,9 @@ import { getBlogPost } from "@/lib/blog-store";
 import { sanitizeBlogToParagraphs } from "@/lib/blog-content";
 import { absoluteUrl } from "@/lib/seo";
 
-export const dynamic = "force-dynamic";
+// Render a published article on first access rather than building the archive.
+export const revalidate = 1800;
+export function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const post = await getBlogPost((await params).slug);

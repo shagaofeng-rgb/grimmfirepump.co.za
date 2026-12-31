@@ -3,7 +3,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-store";
 import { sanitizeBlogToParagraphs } from "@/lib/blog-content";
 import { pageMetadata } from "@/lib/seo";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 1800;
 export const metadata = pageMetadata("Blog", "Technical articles and project guidance from GRIMM PUMP Africa.", "/blog");
 
 export default async function BlogPage() {

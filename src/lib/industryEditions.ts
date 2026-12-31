@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "b29cc30c-789e-5bf3-acab-a5daaacbefc5",
+    "slug": "vertical-booster-two-pressure-zones",
+    "title": "Should one vertical booster serve both pressure zones?",
+    "status": "published",
+    "excerpt": "Two blocks share a tank. One sits uphill. If you size the set for the upper block, what happens to pressure in the lower one when demand drops?",
+    "content": [
+      "On 28 December 2026 eThekwini Municipality reported electrical faults at the Wiggins Waterworks High Lift Pump Station. It explained why the high-lying Chesterville and Sherwood reservoirs felt reduced pumping first and took longer to recover.",
+      "## How that difference shows up on a site",
+      "For a smaller private development, consider two blocks with a 15 m difference in outlet elevation. At zero flow, the difference in static pressure from that elevation alone is roughly 147 kPa for water. A plan view could easily put both blocks the same distance from the pump room.",
+      "We’d assess a Vertical Booster Pump Set against the upper block’s required flow and residual pressure. Then check the pressure at the lowest outlet when demand falls. A shared set may suit both if the lower branch stays within the limits specified by the project engineer.",
+      "## When to price two zones",
+      "If the low branch would exceed its limit, ask the engineer to compare pressure control on that branch with separate duties for the two zones. A higher pump head on its own would make the lower block’s problem worse.",
+      "For an enquiry, give us the tank’s minimum water level, the highest and lowest outlets, expected simultaneous demand and allowable pressure range for each block. We can review the two duties before quoting the set."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2026-12-31T09:19:38+08:00",
+    "updatedAt": "2026-12-31T09:19:38+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Two blocks share a tank. One sits uphill. If you size the set for the upper block, what happens to pressure in the lower one when demand drops?"
+  },
+  {
     "id": "41e50fab-871d-503f-9683-f3cf4559834f",
     "slug": "wqk-sewage-pump-blockage-location",
     "title": "Would a WQK sewage pump help with a recurring blockage?",
@@ -299,6 +320,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "vertical-booster-two-pressure-zones": {"sourceName":"eThekwini Municipality","sourcePublishedAt":"2026-12-28","sourceUrl":"https://economic.durban.gov.za/press-statement/water-supply-interruptions-in-chesterville-sherwood-and-surrounding-areas","productUrl":"/products/Vertical-booster-pump-group","productName":"Vertical Booster Pump Set"},
   "wqk-sewage-pump-blockage-location": {"sourceName":"Pretoria Rekord","sourcePublishedAt":"2026-12-09","sourceUrl":"https://www.citizen.co.za/rekord/news-headlines/2026/12/09/tshwane-metro-clears-sewage-blockages-after-pretoria-north-yards-flood/","productUrl":"/products/WQK-Sewage-Pump-Series-Pump","productName":"WQK cutting submersible sewage pump"},
   "edj-fire-pump-water-supply-boundary": {"sourceName":"Yashmika Dukaran, Megazone","sourcePublishedAt":"2026-12-18","sourceUrl":"https://app.megazone.fm/news/c/0/i/99093135/phoenix-plaza-fire-raises-concerns-over-low-water-pressure-and-supply-disruptions","productUrl":"/products/edj-fire-pump-set","productName":"EDJ Fire Pump Set"},
   "booster-pump-backup-power-water-storage": {"sourceName":"IOL","sourcePublishedAt":"2026-12-25","sourceUrl":"https://iol.co.za/news/south-africa/2026-12-25-tshwane-residents-urged-to-conserve-water-as-supply-challenges-continue/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"variable-frequency water supply equipment"},

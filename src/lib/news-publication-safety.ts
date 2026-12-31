@@ -1,6 +1,6 @@
 import "server-only";
 
-/** Production publication remains opt-in until the verified source catalog and quality gates are live. */
+/** Never promote generated news, even when a legacy deployment flag remains set. */
 export function automaticNewsPublicationEnabled(): boolean {
-  return process.env.NEWS_AUTO_PUBLISH === "true";
+  return false;
 }

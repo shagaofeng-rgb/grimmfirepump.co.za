@@ -3,6 +3,27 @@ import type { NewsArticle } from "./site-data";
 // Original purchasing guides. Supporting references are shown separately from syndicated items.
 export const industryEditions: NewsArticle[] = [
   {
+    "id": "51dc3037-d623-53c3-8457-6d860bcb0a58",
+    "slug": "booster-pump-tank-recovery-peak-demand",
+    "title": "Will a bigger booster pump help while the tank refills?",
+    "status": "published",
+    "excerpt": "Before pricing a bigger booster, check the tank during the morning rush. How quickly does the tank refill, and how fast does it empty at peak demand?",
+    "content": [
+      "On 28 December 2026, Theewaterskloof Municipality put Botrivier’s reservoir levels at about 5%. It said at least 40% was needed to restore sufficient pressure to higher areas. Those figures described that supply system on the day of the notice.",
+      "## What the caretaker can measure",
+      "Take a separate example at a block of flats. If 600 litres enter the storage tank in an hour and residents draw 900 litres, the tank loses 300 litres in that hour. A larger discharge pump can’t close that gap.",
+      "Ask for the tank level at the start and end of the morning peak, along with the inlet meter readings. Where the tank keeps losing usable volume, review replenishment and storage before spending money on another booster.",
+      "## When variable speed is worth pricing",
+      "If water remains available at the pump inlet and pressure at the highest flat still drops as taps open, we’d look at Frequency Conversion Water Supply Equipment. The variable-speed arrangement lets the pump respond to changing demand. Check the existing pipework and pressure losses as part of that review.",
+      "For an enquiry, give us the measured inlet flow, usable tank volume, peak draw and pressure needed at the highest outlet. Include the height from the pump to that outlet so we can assess the duty."
+    ],
+    "category": "Procurement guide",
+    "publishedAt": "2027-01-02T10:02:40+08:00",
+    "updatedAt": "2027-01-02T10:02:40+08:00",
+    "relatedProductIds": [],
+    "geoSummary": "Before pricing a bigger booster, check the tank during the morning rush. How quickly does the tank refill, and how fast does it empty at peak demand?"
+  },
+  {
     "id": "b29cc30c-789e-5bf3-acab-a5daaacbefc5",
     "slug": "vertical-booster-two-pressure-zones",
     "title": "Should one vertical booster serve both pressure zones?",
@@ -320,6 +341,7 @@ export const industryEditions: NewsArticle[] = [
 ];
 
 export const guideReferences: Record<string, {sourceName:string; sourcePublishedAt:string; sourceUrl:string; productUrl:string; productName:string} | undefined> = {
+  "booster-pump-tank-recovery-peak-demand": {"sourceName":"Theewaterskloof Municipality","sourcePublishedAt":"2026-12-28","sourceUrl":"https://twk.gov.za/community-update-botrivier-water-supply/","productUrl":"/products/frequency-conversion-water-supply-equipment","productName":"Frequency Conversion Water Supply Equipment"},
   "vertical-booster-two-pressure-zones": {"sourceName":"eThekwini Municipality","sourcePublishedAt":"2026-12-28","sourceUrl":"https://economic.durban.gov.za/press-statement/water-supply-interruptions-in-chesterville-sherwood-and-surrounding-areas","productUrl":"/products/Vertical-booster-pump-group","productName":"Vertical Booster Pump Set"},
   "wqk-sewage-pump-blockage-location": {"sourceName":"Pretoria Rekord","sourcePublishedAt":"2026-12-09","sourceUrl":"https://www.citizen.co.za/rekord/news-headlines/2026/12/09/tshwane-metro-clears-sewage-blockages-after-pretoria-north-yards-flood/","productUrl":"/products/WQK-Sewage-Pump-Series-Pump","productName":"WQK cutting submersible sewage pump"},
   "edj-fire-pump-water-supply-boundary": {"sourceName":"Yashmika Dukaran, Megazone","sourcePublishedAt":"2026-12-18","sourceUrl":"https://app.megazone.fm/news/c/0/i/99093135/phoenix-plaza-fire-raises-concerns-over-low-water-pressure-and-supply-disruptions","productUrl":"/products/edj-fire-pump-set","productName":"EDJ Fire Pump Set"},
